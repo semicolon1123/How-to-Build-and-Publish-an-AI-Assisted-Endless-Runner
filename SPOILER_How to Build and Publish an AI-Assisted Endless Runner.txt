@@ -1,0 +1,96 @@
+How to Build and Publish an AI-Assisted Endless Runner on Aippy
+
+🔧Tools Used
+
+⭐️Aippy – Game engine and publishing platform
+💡ChatGPT – Understand and refine code
+💡Gemini – Generate and edit visual assets
+💡Kenney Assets  – Pre-made art and audio resources
+💡Affinity – Manual image adjustments
+
+⚠️AI doesn’t build the whole game automatically. It speeds up development and reduces repetitive work.
+
+🧭Step-by-Step Workflow
+
+1️⃣Write a Clear Game Design First
+
+Before generating code, create a simple Game Design Document (GDD) including:
+
+✅ Core gameplay idea
+✅ Controls and movement
+✅ Scoring system
+✅ Obstacles and power-ups
+✅ Difficulty progression
+✅ Visual theme
+
+Then use this structured design as your AI prompt.
+Better prompts = better results.
+
+
+2️⃣ Import Assets Early
+
+Add characters, obstacles, and environment art early in development.
+
+Why?
+
+👉 Collision detection becomes more accurate
+👉 Difficulty balancing feels more realistic
+👉 The game feels more polished
+
+Skipping this often makes the game feel cheap or unrefined.
+
+
+3️⃣Adjust Physics and Collisions
+
+Fine-tune:
+
+🔶 Hitboxes
+🔶 Collision responses
+🔶 Movement physics
+
+This directly affects “game feel.”
+Small adjustments make a big difference.
+
+
+4️⃣Focus on the Core Gameplay Loop
+
+Before adding extras, confirm:
+
+🔘 Is it fun?
+🔘 Does difficulty scale smoothly?
+🔘 Is failure fair?
+🔘 Is it replayable?
+
+If the core loop isn’t strong, nothing else matters.
+
+
+5️⃣Add UI and Visual Polish
+
+Use AI to:
+
+🟢 Generate backgrounds
+🟢 Create UI elements
+🟢 Design menus
+
+Then integrate them into the start screen and game interface.
+
+
+6️⃣Publish and Test
+
+🔹Disable debug tools
+🔹Publish to Remix
+🔹Let real players test
+🔹Collect feedback
+🔹Fix bugs and crashes
+
+Iteration improves the final product.
+
+⭐️Key Lessons
+
+❤️ Always design before prompting AI
+❤️ AI is a tool, not a replacement
+❤️ Early asset integration improves quality
+❤️ Physics and collision tuning are critical
+❤️ Real player feedback is essential
+
+Hope that helps！
